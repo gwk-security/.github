@@ -1,5 +1,8 @@
 <a href="https://gwksecurity.com">
-  <img src="img/gwk-dunnas.png" alt="GWK Security and Dunnas. We connect research and engineering to protect your data." width="100%">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="img/gwk-dunnas.png">
+    <img src="img/gwk-dunnas.webp" alt="GWK Security and Dunnas. We connect research and engineering to protect your data." width="100%">
+  </picture>
 </a>
 
 <p align="center">
