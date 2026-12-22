@@ -1,8 +1,5 @@
 <a href="https://gwksecurity.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="img/gwk-faixa-escuro.png">
-    <img src="img/gwk-faixa-claro.png" alt="GWK Security: the intelligence layer for the post-quantum world." width="100%">
-  </picture>
+  <img src="img/gwk-dunnas.png" alt="GWK Security and Dunnas. We connect research and engineering to protect your data." width="100%">
 </a>
 
 <p align="center">
@@ -14,8 +11,6 @@
 </p>
 
 ---
-
-**We connect research and engineering to protect your data.**
 
 GWK Security measures how exposed organizations are to the quantum computer, checks what is vulnerable inside their
 systems, and follows each fix until it is verified. GWK is part of the
