@@ -1,6 +1,4 @@
-**GWK Security organization profile and issue templates** · [Organization map](https://github.com/gwk-security/gwk/blob/main/MAP.md)
-
-<a href="https://gwksecurity.com/en">
+<a href="https://gwksecurity.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="img/gwk-faixa-escuro.png">
     <img src="img/gwk-faixa-claro.png" alt="GWK Security: the intelligence layer for the post-quantum world." width="100%">
@@ -8,71 +6,74 @@
 </a>
 
 <p align="center">
-  <a href="https://gwksecurity.com/en">gwksecurity.com</a> ·
-  <a href="https://gwksecurity.com/en/metodologia">Methodology</a> ·
-  <a href="https://gwksecurity.com/en/insights">Insights</a> ·
+  <a href="https://gwksecurity.com">gwksecurity.com</a> ·
+  <a href="https://gwksecurity.com/produtos">Products</a> ·
+  <a href="https://gwksecurity.com/research">Research</a> ·
+  <a href="https://gwksecurity.com/insights">Insights</a> ·
   <a href="mailto:contato@gwksecurity.com">contato@gwksecurity.com</a>
 </p>
 
 ---
 
-GWK Security measures how much of each organization's encrypted information remains exposed to
-quantum computers, and for how long that matters. Its core instrument is the **IEQ, Quantum Exposure
-Index**: a published formal model that turns public signals into a 0 to 100 score, explainable and
-reproducible.
+**We connect research and engineering to protect your data.**
 
-**No agent, no credentials, no access to internal systems.** Collection observes what the
-organization already exposes online and organizes that evidence into three dimensions:
-cryptographic vulnerability, observable exposure and confidentiality horizon.
+GWK Security measures how exposed organizations are to the quantum computer, checks what is vulnerable inside their
+systems, and follows each fix until it is verified. GWK is part of the
+[Dunnas Ecosystem](https://www.dunnastecnologia.com.br/): GWK handles research and security, and Dunnas handles engineering.
 
-## Products
+## What we do
 
-One scientific and data foundation, applied to different decisions.
-
-| | Product | What it delivers |
+| | From where | What it does |
 |---|---|---|
-| 01 | **Exposure Report** | The executive readout of the organization's quantum cryptographic exposure, with evidence and priorities. No integration required. |
-| 02 | **Sector Benchmark** | Where the organization stands against peers in the same sector. |
-| 03 | **PQC Readiness Track** | Post-quantum migration as measured impact: score today, projected score and the gain from each milestone. |
-| 04 | Regression Alerts | On the roadmap. |
-| 05 | Third-Party Management | On the roadmap. |
+| **[IEQ, Quantum Exposure Index](https://gwksecurity.com/quantum-exposure-index)** | Outside | Scores exposure to *harvest now, decrypt later* from 0 to 100, using public signals only. Nothing to install and no access to your systems. |
+| **[E.V.A.](https://gwksecurity.com/eva)** | Inside | Our agent finds the cryptography and the known vulnerabilities in your environment, shows which version fixes each one, and tests again after the change. It runs only under a plan you sign. |
+| **[GWK Workspace](https://gwksecurity.com/produtos)** | Both together | Brings the two readings into one place, for your company, your group and your suppliers. |
+| **[Blue Team services](https://gwksecurity.com)** | With your team | Vulnerability management, patches and hardening, post-quantum transition and group governance. SOC and SIEM are rolling out. |
 
 ## Research
 
-The methodology can be read, tested and reviewed.
+The method is open: it can be read, tested and questioned.
 
-- **A Formal Basis for Quantum Cryptographic Exposure Measurement under HNDL Threat.**
-  Rufino, Marcelino & Garcia (2026). [arXiv:2605.22569](https://arxiv.org/abs/2605.22569)
-- **Detectability Limits for Intra-Block Temporal Drift in Finite-Key Entanglement-Based QKD.**
-  Marcelino, Garcia & Rufino (2026). [arXiv:2605.24230](https://arxiv.org/abs/2605.24230)
-- **Quantum Exposure Index Technical Report 2026-S1: Sector-Level HNDL Exposure.**
-  Garcia, Marcelino & Rufino (2026). IEQ applied to 39,903 organizations across 17 sectors.
-  [Zenodo, CC-BY](https://doi.org/10.5281/zenodo.20767648)
+- **IEQ Technical Report 2026-S2.** 248,317 companies scored; 71.3% still use classical key exchange on their most
+  exposed system. [Results](https://gwksecurity.com/sector-report-2026-s2) ·
+  [Zenodo](https://doi.org/10.5281/zenodo.25263372)
+- **IEQ Technical Report 2026-S1.** 39,903 organizations across 17 sectors.
+  [Results](https://gwksecurity.com/sector-report-2026-s1) · [Zenodo](https://doi.org/10.5281/zenodo.20767648)
+- **A Formal Basis for Quantum Cryptographic Exposure Measurement under HNDL Threat.** Preprint,
+  [arXiv:2605.22569](https://arxiv.org/abs/2605.22569)
+- **Detectability Limits for Intra-Block Temporal Drift in Finite-Key Entanglement-Based QKD.** Preprint,
+  [arXiv:2605.24230](https://arxiv.org/abs/2605.24230) · [code](https://github.com/gwk-security/qip-temporal-drift)
 
 ## Founders
 
+GWK started in Campinas, Brazil, when three friends from Unicamp decided to measure quantum risk before prescribing a
+fix.
+
 | | |
 |---|---|
-| **Matheus Rufino**, Founder & CEO | PhD in Physics. Scientific and strategic direction; principal author of the IEQ formal framework. |
-| **Rafael Duarte Marcelino**, Founder & CTO | Mechanical Engineering, MBA in Data Science. Data architecture, analytics and platform engineering for IEQ. |
-| **Julio Smanioto Garcia**, Founder & CSO | MSc in Physics. Scientific front for QKD, post-quantum cryptography and experimental research. |
+| **Matheus Rufino**, Founder and CEO | PhD in Physics. First author of the IEQ formal basis. |
+| **Rafael Duarte Marcelino**, Founder and CTO | Mechanical engineer, MBA in Data Science. First author of the QKD temporal drift study. |
+| **Julio Smanioto Garcia**, Founder and CSO | MSc in Physics. First author of the IEQ 2026-S1 report. |
 
 ---
 
 <details>
 <summary><b>Em português</b></summary>
 
-**A camada de inteligência do mundo pós-quântico.**
+**Conectamos pesquisa e engenharia para proteger seus dados.**
 
-A GWK Security mede quanto da informação cifrada de cada organização continua exposta ao computador
-quântico, e por quanto tempo isso importa. O instrumento central é o **IEQ, Índice de Exposição
-Quântica**: um modelo formal publicado, que transforma sinais públicos em um score de 0 a 100,
-explicável e reprodutível. Sem agente, sem credencial, sem acesso aos sistemas internos.
+A GWK Security mede a exposição das organizações ao computador quântico, verifica o que está vulnerável dentro dos
+sistemas delas e acompanha cada correção até a conferência. A GWK faz parte do Ecossistema Dunnas: a GWK cuida da
+pesquisa e da segurança, e a Dunnas, da engenharia.
 
-Produtos: Relatório de Exposição, Benchmark Setorial e PQC Readiness Track, com Alertas de Regressão
-e Gestão de Terceiros em roadmap. Metodologia e dados públicos no
-[arXiv](https://arxiv.org/abs/2605.22569) e no [Zenodo](https://doi.org/10.5281/zenodo.20767648).
+- **[IEQ, Índice de Exposição Quântica](https://gwksecurity.com/pt/indice-de-exposicao-quantica):** a leitura de fora, de
+  0 a 100, só com sinais públicos.
+- **[E.V.A.](https://gwksecurity.com/pt/eva):** o agente que verifica por dentro, só com um plano assinado por você.
+- **[GWK Workspace](https://gwksecurity.com/pt/produtos):** as duas leituras juntas, da empresa, do grupo e dos
+  fornecedores.
+- **Blue Team:** nossa equipe trabalhando com a sua. SOC e SIEM em implantação.
 
-[gwksecurity.com](https://gwksecurity.com) · contato@gwksecurity.com
+[Relatório IEQ 2026-S2](https://gwksecurity.com/pt/relatorio-2026-s2), com 248.317 empresas ·
+[gwksecurity.com](https://gwksecurity.com/pt) · contato@gwksecurity.com
 
 </details>
